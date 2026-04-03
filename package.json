@@ -1,0 +1,15 @@
+{
+  "name": "umar-bot",
+  "version": "1.0.0",
+  "description": "Chat with Umar - anime & roblox demon from Pakistan",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
